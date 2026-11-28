@@ -86,26 +86,27 @@
 <!-- ===================== PROJECTS ===================== -->
 <h2>📂 Featured Projects</h2>
 
-<!-- TODO: replace each REPO-LINK with the project's GitHub URL, and edit the descriptions/tech if needed -->
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🗄️ AssetVault</h3>
-      <p>A tailored IT asset management tool for keeping track of devices, assignments and records in one place.</p>
+      <p>A self-contained IT asset management (ITAM) platform built on native PowerShell, with a modern WPF interface for recording asset assignments and collecting hardware details (CPU, RAM, disk health).</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-302b63?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Django-302b63?style=flat-square&logo=django&logoColor=white" />
+        <img src="https://img.shields.io/badge/PowerShell-302b63?style=flat-square&logo=powershell&logoColor=white" />
+        <img src="https://img.shields.io/badge/WPF-302b63?style=flat-square&logo=windows&logoColor=white" />
+        <img src="https://img.shields.io/badge/License-MIT-302b63?style=flat-square" />
       </p>
-      <a href="REPO-LINK"><b>View repository →</b></a>
+      <a href="https://github.com/praisoncherian/AssetVault"><b>View repository →</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 NGO Accounting Platform</h3>
-      <p>An accounting platform built for the needs of NGOs: income, expenses and reporting made simple.</p>
+      <h3>📊 Accounting SaaS App</h3>
+      <p>A simple accounting SaaS starter for tracking income, expenses and multiple accounts. A clean base for building and scaling a financial management tool, such as accounting for NGOs.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-302b63?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Django-302b63?style=flat-square&logo=django&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js-302b63?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Supabase-302b63?style=flat-square&logo=supabase&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-302b63?style=flat-square&logo=javascript&logoColor=white" />
       </p>
-      <a href="REPO-LINK"><b>View repository →</b></a>
+      <a href="https://github.com/praisoncherian/accounting_SaaS_App"><b>View repository →</b></a>
     </td>
   </tr>
 </table>
